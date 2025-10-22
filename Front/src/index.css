@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-ant: anthropicSerif, "anthropicSerif Fallback", Georgia,
+    "Times New Roman", Times, serif;
+  --font-as: anthropicSans, "anthropicSans Fallback", system-ui, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+}
+
+@layer {
+  .scrollbar-custom {
+    scrollbar-width: thin;
+    scrollbar-color: #81817c transparent;
+  }
+}
